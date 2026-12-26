@@ -14,7 +14,7 @@
 }
 
 html {
-    scroll-behavior: smooth;
+    scroll-behavior: auto; /* JS handles the animation */
 }
 
 body {
@@ -394,6 +394,26 @@ footer {
 }
 
 
+
+
+/* PRODUCTS GRID */
+
+.products-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    margin-top: 90px;
+}
+
+.product-card .product-view {
+    height: 360px;
+}
+
+.product-card .product-view img {
+    padding: 15px;
+}
+
+
 /* MOBILE RESPONSIVENESS */
 
 @media (max-width: 750px) {
@@ -477,6 +497,16 @@ footer {
 
     .collection-description {
         text-align: left;
+    }
+
+
+    .products-grid {
+        grid-template-columns: 1fr;
+        gap: 60px;
+    }
+
+    .product-card .product-view {
+        height: 220px;
     }
 
     .product-heading {
